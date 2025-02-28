@@ -1,5 +1,11 @@
 [Home](Home)
 
-  [Tutorials](Tutorials)
+[News](News)
 
-  [Updates](Updates)
+[Tutorials](Tutorials)
+
+[Standards](Standards)
+
+[Project Roadmap](Project Roadmap)
+[Project Requirements](Project Requirements)
+
