@@ -2,7 +2,7 @@
 Upon the conveyance of a 反省 / self-reflection meeting conducted by Alejandro, David, Sergio, JC, and Alec, it has been decided that several improvements in running of the URC sub-project shall be implemented to better align the competition with the [**Mission of RAS**](https://www.ieee-ras.org/about-ras):
 - **1. 🦾 Internal Design Competitions** shall be held to prototype, refine our designs, and explore the design of each module of the rover and maintain recent positive forward progress.
 - **2. 📏 Standardization**  of key hardware (e.g. 20mm 8020 extrusion, 8x22x7 bearings, M3 screws and bolts, XT60 connectors for batteries), software (e.g. Onshape for CAD, git, ROS2, etc.), and tooling (e.g. 3D printing processes) shall be implemented.
-- **3.** A **Chief Engineer** 🔧 shall be appointed and made responsible for representing the needs of the customer (The URC judges)
+- **3.** 🔧 A **Chief Engineer** shall be appointed and made responsible for representing the needs of the customer (The URC judges)
 	- **3a.** The Chief Engineer shall create a **Unified Front Organization ("UFO") Document** of less than 10 pages expressing system requirements and a unified vision for our URC entry to every member of RAS in high-level language.
 	- **3b.** A **Simultaneous Engineer** shall be appointed per module of the rover to run a cross-functional team dedicated to the successful implementation of the module.
 	- **3c.** A weekly **Obeya** meeting shall be conducted by the Chief Engineer and Simultaneous Engineers to visualize, coordinate, and de-conflict rover modules. The Chief Engineer is responsible for ensuring module designs have correct outcome, correct interoperability, and correct pricing.
