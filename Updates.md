@@ -1,4 +1,4 @@
-# 2025-02-28 - RAS Organization Update for URC
+# 2025-02-28 - RAS URC Update
 Upon the conveyance of a 反省 / self-reflection meeting conducted by Alejandro, David, Sergio, JC, and Alec, it has been decided that several improvements in running of the URC sub-project shall be implemented to better align the competition with the [**Mission of RAS**](https://www.ieee-ras.org/about-ras):
 - **1. 🦾 Internal Design Competitions** shall be held to prototype, refine our designs, and explore the design of each module of the rover and maintain recent positive forward progress.
 - **2. 📏 Standardization**  of key hardware (e.g. 20mm 8020 extrusion, 8x22x7 bearings, M3 screws and bolts, XT60 connectors for batteries), software (e.g. Onshape for CAD, git, ROS2, etc.), and tooling (e.g. 3D printing processes) shall be implemented.
