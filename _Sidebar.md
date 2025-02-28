@@ -10,3 +10,5 @@
 
 [Project Requirements](Project-Requirements)
 
+[Workshops](Workshops)
+
