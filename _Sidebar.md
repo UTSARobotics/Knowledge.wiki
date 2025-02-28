@@ -1,2 +1,2 @@
 [Home](Home)
-* [Updates](Updates)
+  [Updates](Updates)
