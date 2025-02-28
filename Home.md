@@ -1,3 +1,3 @@
-# Welcome to the UTSA RAS Wiki! 📚
+# Welcome to the Wiki! 📚
 
 This is our knowledge base. Here, we post tutorials, standards, and guides to help you get started on your robotics journey...
