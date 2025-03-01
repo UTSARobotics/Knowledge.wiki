@@ -1,4 +1,3 @@
-# 5-Year Vision
 *Authored by Alec Graves on 2025-02-28*
 
 The IEEE RAS organization [lays out](https://www.ieee-ras.org/about-ras) a clear vision for the RAS professional society:
