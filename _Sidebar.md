@@ -6,9 +6,6 @@
 
 ### [Standards](Standards)
 
-### [Project Roadmap](Project-Roadmap)
+### [Project](Project-Roadmap)
 
-### [Project Requirements](Project-Requirements)
-
-### [Workshops](Workshops)
-
+### [Vision](Vision)
