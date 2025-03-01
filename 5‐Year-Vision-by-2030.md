@@ -18,7 +18,7 @@ To this end, we shall construct a 5-year goal for the organization:
 4. In fulfilling the goals of our RAS parent organization, we will use, create, improve, and release free software and open hardware resources for all competition challenges we compete in.
 5. To further achieve financial support for training, education, and skillset development of our members and others around the world, we shall work with industry partners to market our designs and software as a training and research platform for advanced robotics projects around the world. Income from this effort will be redirected to our organization to facilitate training and support for our members and success on the international competitive robotics and research stages.
 
-In summary, we shall gain international notoriety as a robotics organization known for performing and operating to a high level of scientific, technological, and engineering achievement, and we will openly share what we learn with the rest of the world to benefit our members, the technical profession, and humanity.
+In summary, by 2030, we shall gain international notoriety as a robotics organization known for performing and operating to a high level of scientific, technological, and engineering achievement, and we will openly share what we learn with the rest of the world to benefit our members, the technical profession, and humanity.
 
 ## Year One: 2025
 - In the first year, we shall apply for internal and external research grants, acquiring >$20k in funding and meeting design requirements to compete in the URC challenge.
