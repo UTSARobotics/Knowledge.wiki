@@ -4,15 +4,11 @@
 ### [Club Structure](Club)
 ### [Vision](5‐Year-Vision-by-2030)
 ### [Workshops](Workshops)
+### [Wiki Contribution](Tutorial-New-Post)
 
 # University Rover Challenge
 ### [URC Overview](URC)
-### [URC Tutorials](Tutorials)
    * [Getting Started](URC-Getting-Started)
-   * [Technical Requirements](URC-Technical-Requirements)
 
-# Technical Resources
-### [Tutorials](Tutorials)
-   * [Wiki Contribution](Tutorial-New-Post)
-     * [Making a new post](Tutorial-New-Post)
+### [URC Tutorials](Tutorials)   
    * [Onshape Quick Start Guide](Tutorial-Onshape-QS)
