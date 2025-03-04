@@ -1,7 +1,7 @@
 # Onshape Quick Start Guide
 
 ## New User
-Sign up with your student email using the [[Education Link](https://www.onshape.com/en/education/)](https://www.onshape.com/en/education/). This gives you access to the full professional features of Onshape for free with your academic account.
+Sign up with your student email using the [Education Link](https://www.onshape.com/en/education/). This gives you access to the full professional features of Onshape for free with your academic account.
 
 ## Getting Started
 Onshape has an excellent tutorials section to help you become familiar with the platform. The following sections will describe which tutorials to complete based on your CAD experience level and role in your Module Development Team (MDT).
