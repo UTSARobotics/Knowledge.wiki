@@ -6,6 +6,8 @@ Sign up with your student email [Education Link](https://www.onshape.com/en/educ
 ## Getting Started
 Onshape has a great tutorials section to get familiar with the platform. This guide breaks down which tutorials to complete based on your experience level and role in the MDT (Module Development Team).
 
+The complete list can be found [here](https://learn.onshape.com/learning-paths/onshape-fundamentals).
+
 ## Experience Levels
 
 ### Complete Beginner (No CAD experience)
@@ -22,7 +24,7 @@ If you've never used CAD software before:
 ### Intermediate (Some CAD experience)
 If you've used other CAD programs but are new to Onshape:
 1. **Start Here:**
-   - [10 Essential Onshape Tips](https://learn.onshape.com/articles/ten-essential-onshape-tips) - Quick orientation
+   - [10 Essential Onshape Tips](https://learn.onshape.com/courses/10-essential-onshape-tips) - Quick orientation
    - [Navigating a Document](https://learn.onshape.com/courses/navigating-a-document) - Learn Onshape-specific workflows
 
 2. **Key Skills:**
