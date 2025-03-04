@@ -1,0 +1,1 @@
+- Sign up with your student email [Education Link](https://www.onshape.com/en/education/)
