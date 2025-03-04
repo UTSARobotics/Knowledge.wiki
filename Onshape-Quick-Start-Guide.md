@@ -8,6 +8,7 @@ Onshape has a great tutorials section to get familiar with the platform. This gu
 
 The complete list can be found [here](https://learn.onshape.com/learning-paths/onshape-fundamentals).
 - [Role-Specific Recommendations](#role-specific-recommendations)
+- [Team Collaboration Tips](#team-collaboration-tips)
 - [Experience Levels](#experience-levels)
 - [Need Additional Help?](#need-additional-help)
 
