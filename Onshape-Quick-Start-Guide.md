@@ -1,90 +1,84 @@
 # Onshape Quick Start Guide
 
 ## New User
-Sign up with your student email using the [Education Link](https://www.onshape.com/en/education/). This gives you access to the full professional features of Onshape for free with your academic account.
+Sign up with your student email [Education Link](https://www.onshape.com/en/education/)
 
 ## Getting Started
-Onshape has an excellent tutorials section to help you become familiar with the platform. The following sections will describe which tutorials to complete based on your CAD experience level and role in your Module Development Team (MDT).
+Onshape has a great tutorials section to get familiar with the platform. This guide breaks down which tutorials to complete based on your experience level and role in the MDT (Module Development Team).
 
-## Tutorial Recommendations by Experience Level
+## Experience Levels
 
-### Beginner (New to CAD)
-For team members with no prior CAD experience who need to learn the basics:
+### Complete Beginner (No CAD experience)
+If you've never used CAD software before:
+1. **Must Complete:**
+   - [Navigating Onshape](https://learn.onshape.com/courses/navigating-onshape) - Learn the interface basics
+   - [Navigating a Document](https://learn.onshape.com/courses/navigating-a-document) - Essential for working with team files
+   - [Introduction to Sketching](https://learn.onshape.com/courses/introduction-to-sketching) - Foundation skill
 
-1. **Start Here**: 
-   - [[Onshape Hands-On Test Drive](https://learn.onshape.com/learn/course/onshape-test-drive/onshape-hands-on-test-drive/onshape-hands-on-test-drive)](https://learn.onshape.com/learn/course/onshape-test-drive/onshape-hands-on-test-drive/onshape-hands-on-test-drive) - A guided tour highlighting key features
-   - [[Navigating Onshape](https://learn.onshape.com/learn/course/navigating-onshape)](https://learn.onshape.com/learn/course/navigating-onshape) - Learn the user interface basics
+2. **Recommended Next:**
+   - [Onshape Hands-On Test Drive](https://learn.onshape.com/courses/onshape-test-drive) - Guided practical experience
+   - [Introduction to Part Studios](https://learn.onshape.com/courses/introduction-to-part-studios) - Learn basic modeling
 
-2. **Essential Skills**:
-   - [[Introduction to Sketching](https://learn.onshape.com/learn/course/introduction-to-sketching)](https://learn.onshape.com/learn/course/introduction-to-sketching)
-   - [[Introduction to Part Studios](https://learn.onshape.com/learn/course/introduction-to-part-studios)](https://learn.onshape.com/learn/course/introduction-to-part-studios)
+### Intermediate (Some CAD experience)
+If you've used other CAD programs but are new to Onshape:
+1. **Start Here:**
+   - [10 Essential Onshape Tips](https://learn.onshape.com/articles/ten-essential-onshape-tips) - Quick orientation
+   - [Navigating a Document](https://learn.onshape.com/courses/navigating-a-document) - Learn Onshape-specific workflows
 
-3. **Recommended Practice Project**:
-   - Create a simple mounting bracket
-   - Design a basic connector or adapter relevant to your MDT
+2. **Key Skills:**
+   - [Multi-Part Part Studios](https://learn.onshape.com/courses/multi-part-part-studios) - Different from traditional CAD
+   - [Onshape Assemblies](https://learn.onshape.com/courses/onshape-assemblies) - Learn Onshape's mating system
+   - [Collaboration in Onshape](https://learn.onshape.com/courses/collaboration-in-onshape) - Essential for team projects
 
-### Intermediate (Familiar with other CAD systems)
-For team members who have used other CAD software but are new to Onshape:
-
-1. **Start Here**:
-   - [[10 Essential Onshape Tips](https://learn.onshape.com/learn/article/ten-essential-onshape-tips)](https://learn.onshape.com/learn/article/ten-essential-onshape-tips)
-   - [[Navigating a Document](https://learn.onshape.com/learn/course/navigating-a-document)](https://learn.onshape.com/learn/course/navigating-a-document)
-
-2. **Essential Skills**:
-   - [[Multi-Part Part Studios](https://learn.onshape.com/learn/course/multi-part-part-studios)](https://learn.onshape.com/learn/course/multi-part-part-studios) - Master Onshape's unique top-down design approach
-   - [[Onshape Assemblies](https://learn.onshape.com/learn/course/onshape-assemblies)](https://learn.onshape.com/learn/course/onshape-assemblies) - Learn to use high-level mates
-
-3. **Collaboration Skills**:
-   - [[Collaboration in Onshape](https://learn.onshape.com/learn/course/collaboration-in-onshape)](https://learn.onshape.com/learn/course/collaboration-in-onshape)
-   - [[Document History and Versions](https://learn.onshape.com/learn/course/document-history-and-versions)](https://learn.onshape.com/learn/course/document-history-and-versions)
-
-### Advanced (CAD Design Lead)
-For MDT members responsible for creating or managing major assemblies:
-
-1. **Advanced Design Skills**:
-   - [[Branching and Merging](https://learn.onshape.com/learn/course/branching-and-merging)](https://learn.onshape.com/learn/course/branching-and-merging)
-   - [[Linked Documents](https://learn.onshape.com/learn/course/linked-documents)](https://learn.onshape.com/learn/course/linked-documents)
-   - [[Maximizing Document Performance](https://learn.onshape.com/learn/course/maximizing-document-performance)](https://learn.onshape.com/learn/course/maximizing-document-performance)
-
-2. **Documentation Skills**:
-   - [[Detailed Drawings](https://learn.onshape.com/learn/course/detailed-drawings)](https://learn.onshape.com/learn/course/detailed-drawings)
-   - [[Document Management](https://learn.onshape.com/learn/course/document-management)](https://learn.onshape.com/learn/course/document-management)
+### Advanced (Mechanical Design Lead)
+For team members responsible for managing major assemblies:
+1. **Must Complete:**
+   - [Document Management](https://learn.onshape.com/courses/document-management) - Keep complex projects organized
+   - [Branching and Merging](https://learn.onshape.com/courses/branching-and-merging) - Critical for parallel design work
+   - [Document History and Versions](https://learn.onshape.com/courses/document-history-and-versions) - Version control
+   - [Maximizing Document Performance](https://learn.onshape.com/courses/maximizing-document-performance) - Rover models get complex
 
 ## Role-Specific Recommendations
 
-### Electrical Engineers & System Integrators
-If you primarily need to reference designs to determine measurements, clearances, and integration points:
+### Non-ME Members
+For those who just need to check measurements, wire routing paths, etc:
 
-1. **Essential Skills**:
-   - [[Navigating Onshape](https://learn.onshape.com/learn/course/navigating-onshape)](https://learn.onshape.com/learn/course/navigating-onshape)
-   - [[Navigating a Document](https://learn.onshape.com/learn/course/navigating-a-document)](https://learn.onshape.com/learn/course/navigating-a-document)
+**Essential Training:**
+1. [Navigating Onshape](https://learn.onshape.com/courses/navigating-onshape) - Learn the basics
+2. [Navigating a Document](https://learn.onshape.com/courses/navigating-a-document) - Access team models
+
+**Key Skills to Practice:**
+- Using the measure tool to determine distances and clearances
+- Working with section views to see internal routing paths
+- Using the assembly explode feature to understand component relationships
+- Accessing Part Studio information without accidentally modifying designs
 
 
-### Mechanical Engineers
-For those designing mechanical components and subsystems:
+### Mechanical Designers
+For members actively designing rover components:
 
-1. **Complete the Full Fundamentals Path**:
-   - All courses in the Onshape Fundamentals learning pathway
-   - Pay special attention to Multi-Part Part Studios and Assemblies
-
-2. **Best Practices**:
-   - Always add appropriate metadata/properties to parts
-   - Use descriptive naming conventions
-   - Comment on complex features for other team members
+**Complete Learning Path:**
+- Follow the full [Onshape Fundamentals](https://learn.onshape.com/learn/learning-path/onshape-fundamentals) pathway in order
+- Pay extra attention to [Multi-Part Part Studios](https://learn.onshape.com/courses/multi-part-part-studios) and [Linked Documents](https://learn.onshape.com/courses/linked-documents)
 
 ## Team Collaboration Tips
 
-1. **Permission Settings**:
-   - Use "Can View" for members who only need reference access
-   - Use "Can Edit" for active contributors to that specific module
-   - Use "Can Manage" sparingly for team leads
+1. **Accessing the URC CAD:**
+   - URC team leads will send you document access links
+   - Use "View-only" access for reference (EEs, integration team)
+   - Only edit in your assigned subsystem areas
 
-2. **Version Control**:
-   - Create named versions at major milestones
-   - Use descriptive comments when making significant changes
-   - Leverage branching for experimental design iterations
+2. **Getting Measurements:**
+   - Use the measure tool (M key) to check dimensions
+   - Create section views to see inside assemblies
+   - Add comments with questions by right-clicking and selecting "Add Comment"
 
-3. **Communication**:
-   - Use the comment feature to ask questions about specific aspects of a design
-   - Tag team members using the @ symbol to notify them of questions or changes
-   - Keep all design discussions within Onshape when possible to maintain context
+3. **Best Practices:**
+   - Always work in the correct workspace branch
+   - Add clear comments when making significant changes
+   - Use the version history to track changes
+
+## Need Additional Help?
+- Ask your MDT lead
+- Post questions in the the Discord
+- Reference the full [Onshape Learning Center](https://learn.onshape.com/)
