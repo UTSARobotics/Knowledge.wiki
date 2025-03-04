@@ -8,37 +8,8 @@ Onshape has a great tutorials section to get familiar with the platform. This gu
 
 The complete list can be found [here](https://learn.onshape.com/learning-paths/onshape-fundamentals).
 
-## Experience Levels
+-[Role-Specific Recommendations](Role-Specific Recommendations)
 
-### Complete Beginner (No CAD experience)
-If you've never used CAD software before:
-1. **Must Complete:**
-   - [Navigating Onshape](https://learn.onshape.com/courses/navigating-onshape) - Learn the interface basics
-   - [Navigating a Document](https://learn.onshape.com/courses/navigating-a-document) - Essential for working with team files
-   - [Introduction to Sketching](https://learn.onshape.com/courses/introduction-to-sketching) - Foundation skill
-
-2. **Recommended Next:**
-   - [Onshape Hands-On Test Drive](https://learn.onshape.com/courses/onshape-test-drive) - Guided practical experience
-   - [Introduction to Part Studios](https://learn.onshape.com/courses/introduction-to-part-studios) - Learn basic modeling
-
-### Intermediate (Some CAD experience)
-If you've used other CAD programs but are new to Onshape:
-1. **Start Here:**
-   - [10 Essential Onshape Tips](https://learn.onshape.com/courses/10-essential-onshape-tips) - Quick orientation
-   - [Navigating a Document](https://learn.onshape.com/courses/navigating-a-document) - Learn Onshape-specific workflows
-
-2. **Key Skills:**
-   - [Multi-Part Part Studios](https://learn.onshape.com/courses/multi-part-part-studios) - Different from traditional CAD
-   - [Onshape Assemblies](https://learn.onshape.com/courses/onshape-assemblies) - Learn Onshape's mating system
-   - [Collaboration in Onshape](https://learn.onshape.com/courses/collaboration-in-onshape) - Essential for team projects
-
-### Advanced (Mechanical Design Lead)
-For team members responsible for managing major assemblies:
-1. **Must Complete:**
-   - [Document Management](https://learn.onshape.com/courses/document-management) - Keep complex projects organized
-   - [Branching and Merging](https://learn.onshape.com/courses/branching-and-merging) - Critical for parallel design work
-   - [Document History and Versions](https://learn.onshape.com/courses/document-history-and-versions) - Version control
-   - [Maximizing Document Performance](https://learn.onshape.com/courses/maximizing-document-performance) - Rover models get complex
 
 ## Role-Specific Recommendations
 
@@ -79,6 +50,39 @@ For members actively designing rover components:
    - Always work in the correct workspace branch
    - Add clear comments when making significant changes
    - Use the version history to track changes
+
+## Experience Levels
+
+### Complete Beginner (No CAD experience)
+If you've never used CAD software before:
+1. **Must Complete:**
+   - [Navigating Onshape](https://learn.onshape.com/courses/navigating-onshape) - Learn the interface basics
+   - [Navigating a Document](https://learn.onshape.com/courses/navigating-a-document) - Essential for working with team files
+   - [Introduction to Sketching](https://learn.onshape.com/courses/introduction-to-sketching) - Foundation skill
+
+2. **Recommended Next:**
+   - [Onshape Hands-On Test Drive](https://learn.onshape.com/courses/onshape-test-drive) - Guided practical experience
+   - [Introduction to Part Studios](https://learn.onshape.com/courses/introduction-to-part-studios) - Learn basic modeling
+
+### Intermediate (Some CAD experience)
+If you've used other CAD programs but are new to Onshape:
+1. **Start Here:**
+   - [10 Essential Onshape Tips](https://learn.onshape.com/courses/10-essential-onshape-tips) - Quick orientation
+   - [Navigating a Document](https://learn.onshape.com/courses/navigating-a-document) - Learn Onshape-specific workflows
+
+2. **Key Skills:**
+   - [Multi-Part Part Studios](https://learn.onshape.com/courses/multi-part-part-studios) - Different from traditional CAD
+   - [Onshape Assemblies](https://learn.onshape.com/courses/onshape-assemblies) - Learn Onshape's mating system
+   - [Collaboration in Onshape](https://learn.onshape.com/courses/collaboration-in-onshape) - Essential for team projects
+
+### Advanced (Mechanical Design Lead)
+For team members responsible for managing major assemblies:
+1. **Must Complete:**
+   - [Document Management](https://learn.onshape.com/courses/document-management) - Keep complex projects organized
+   - [Branching and Merging](https://learn.onshape.com/courses/branching-and-merging) - Critical for parallel design work
+   - [Document History and Versions](https://learn.onshape.com/courses/document-history-and-versions) - Version control
+   - [Maximizing Document Performance](https://learn.onshape.com/courses/maximizing-document-performance) - Rover models get complex
+
 
 ## Need Additional Help?
 - Ask your MDT lead
