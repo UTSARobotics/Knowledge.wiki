@@ -1,11 +1,11 @@
 ### [Home](Home)
-
 ### [News](News)
-
 ### [Tutorials](Tutorials)
-
+   * [Wiki Contribution](Tutorial-New-Post)
+      * [Making a new post](Tutorial-New-Post)
+   * [Onshape](Tutorial-Onshape)
+      * [Onshape Quick Start Guide](Tutorial-Onshape-QS)
 ### [Standards](Standards)
-
+   * [Toyota Design Principles](Toyota-Design-Principles)
 ### [Project](Project-Roadmap)
-
 ### [Vision](5‐Year-Vision-by-2030)
