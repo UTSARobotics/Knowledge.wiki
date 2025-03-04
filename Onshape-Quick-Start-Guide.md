@@ -8,8 +8,8 @@ Onshape has a great tutorials section to get familiar with the platform. This gu
 
 The complete list can be found [here](https://learn.onshape.com/learning-paths/onshape-fundamentals).
 - [Role-Specific Recommendations](#role-specific-recommendations)
-- [Team Collaboration Tips](#team-collaboration-tips)
 - [Experience Levels](#experience-levels)
+- [Team Collaboration Tips](#team-collaboration-tips)
 - [Need Additional Help?](#need-additional-help)
 
 
@@ -36,22 +36,6 @@ For members actively designing rover components:
 - Follow the full [Onshape Fundamentals](https://learn.onshape.com/learn/learning-path/onshape-fundamentals) pathway in order
 - Pay extra attention to [Multi-Part Part Studios](https://learn.onshape.com/courses/multi-part-part-studios) and [Linked Documents](https://learn.onshape.com/courses/linked-documents)
 
-## Team Collaboration Tips
-
-1. **Accessing the URC CAD:**
-   - URC team leads will send you document access links
-   - Use "View-only" access for reference (EEs, integration team)
-   - Only edit in your assigned subsystem areas
-
-2. **Getting Measurements:**
-   - Use the measure tool (M key) to check dimensions
-   - Create section views to see inside assemblies
-   - Add comments with questions by right-clicking and selecting "Add Comment"
-
-3. **Best Practices:**
-   - Always work in the correct workspace branch
-   - Add clear comments when making significant changes
-   - Use the version history to track changes
 
 ## Experience Levels
 
@@ -84,6 +68,22 @@ For team members responsible for managing major assemblies:
    - [Branching and Merging](https://learn.onshape.com/courses/branching-and-merging) - Critical for parallel design work
    - [Document History and Versions](https://learn.onshape.com/courses/document-history-and-versions) - Version control
    - [Maximizing Document Performance](https://learn.onshape.com/courses/maximizing-document-performance) - Rover models get complex
+## Team Collaboration Tips
+
+1. **Accessing the URC CAD:**
+   - URC team leads will send you document access links
+   - Use "View-only" access for reference (EEs, integration team)
+   - Only edit in your assigned subsystem areas
+
+2. **Getting Measurements:**
+   - Use the measure tool (M key) to check dimensions
+   - Create section views to see inside assemblies
+   - Add comments with questions by right-clicking and selecting "Add Comment"
+
+3. **Best Practices:**
+   - Always work in the correct workspace branch
+   - Add clear comments when making significant changes
+   - Use the version history to track changes
 
 
 ## Need Additional Help?
