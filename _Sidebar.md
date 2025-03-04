@@ -7,7 +7,7 @@
 ### [Wiki Contribution](Tutorial-New-Post)
 
 # University Rover Challenge
-### [URC Overview](URC)
+### [URC Overview](URC-Overview)
    * [Getting Started](URC-Getting-Started)
 
 ### [URC Tutorials](Tutorials)   
