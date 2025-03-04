@@ -7,8 +7,7 @@ Sign up with your student email [Education Link](https://www.onshape.com/en/educ
 Onshape has a great tutorials section to get familiar with the platform. This guide breaks down which tutorials to complete based on your experience level and role in the MDT (Module Development Team).
 
 The complete list can be found [here](https://learn.onshape.com/learning-paths/onshape-fundamentals).
-
--[Role-Specific Recommendations](/Role-Specific-Recommendations)
+- [Role-Specific Recommendations](#role-specific-recommendations)
 
 
 ## Role-Specific Recommendations
