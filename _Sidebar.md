@@ -9,6 +9,7 @@
 # University Rover Challenge
 ### [URC Overview](URC-Overview)
    * [Getting Started](URC-Getting-Started)
+   * [Standards](URC-)
 
 ### [URC Tutorials](Tutorials)   
    * [Onshape Quick Start Guide](Onshape-Quick-Start-Guide)
