@@ -26,6 +26,7 @@ For parts with steep overhangs over 45° Use support material by enabling it in 
 - If printer is enclosed leave it closed while printing to minimize deformation
 - PLA breaks down quickly in UV, keep the filament and prints away from direct sunlight
 
+---
 
 ## For Carbon Fiber Nylon Prints:
 Carbon fiber nylon is a strong, durable material ideal for high-performance applications. However, it requires special handling due to its cost, abrasive nature, and moisture sensitivity. **NEVER PRINT IN CARBON FIBER NYLON WITHOUT PROPER SETUP, AND VALIDATE YOUR PRINT WITH A CHEAPER FILAMENT BEFORE USING CF!!**  
@@ -49,8 +50,6 @@ Below are the standard slicer settings for **carbon fiber nylon prints**. Follow
 ### **Support Material**  
 For parts with steep overhangs over **45°**, enable support material in the slicer.  
 Carbon fiber nylon requires **breakaway or dissolvable supports** (e.g., **PVA or HIPS**) for clean removability. Or if a multi material printer is available use another filament as support  
-
----
 
 ### **Additional Considerations**:
 - **Hardened Nozzle Required**: Carbon fiber is highly abrasive; use a **hardened steel, ruby, or tungsten carbide nozzle**.
