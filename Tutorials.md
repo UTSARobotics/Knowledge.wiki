@@ -4,7 +4,7 @@ The Tutorial page provides a guide to getting started on RAS projects.
 
 ## Wiki Contribution
 
-- [Making a new post](Tutorial-New Post)
+- [Making a new post](Tutorial-New-Post)
 
 ## Onshape
 
