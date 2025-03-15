@@ -11,7 +11,7 @@
    * [Getting Started](URC-Getting-Started)
    * [Standards](Standards)
 
-### [URC Tutorials](Tutorials)   
+### Guides  
   #### Onshape
    * [Onshape Quick Start Guide](Onshape-Quick-Start-Guide)
    * [Onshape Best Practices](Onshape-Best-Practices)
