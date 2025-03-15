@@ -15,5 +15,5 @@
   #### Onshape
    * [Onshape Quick Start Guide](Onshape-Quick-Start-Guide)
    * [Onshape Best Practices](Onshape-Best-Practices)
-  ### Mission Planner (Ardupilot)
+  #### Mission Planner (Ardupilot)
    * [Mission Planner Quick Start Guide](Mission-Planner-Quick-Start-Guide)
