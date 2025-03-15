@@ -1,10 +1,10 @@
 ## Club Information:
-### [Home](Home)
-### [News](News)
-### [Club Structure](Club)
-### [Vision](5‐Year-Vision-by-2030)
-### [Workshops](Workshops)
-### [Wiki Contribution](Tutorial-New-Post)
+  * [Home](Home)
+  * [News](News)
+  * [Club Structure](Club)
+  * [Vision](5‐Year-Vision-by-2030)
+  * [Workshops](Workshops)
+  * [Wiki Contribution](Tutorial-New-Post)
 
 ## University Rover Challenge:
   * [Project Overview](URC-Overview)
