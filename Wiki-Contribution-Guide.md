@@ -152,4 +152,4 @@ For the printer selection, you can select the X-Plus 1 version as seen in the im
 ```
 
 ## Need Help?
-If you encounter any issues while contributing to the wiki, please reach out to the club officers or post in the #github-help channel on our Discord server.
+If you encounter any issues while contributing to the wiki, please reach out to the club officers or post in the on our Discord server.
