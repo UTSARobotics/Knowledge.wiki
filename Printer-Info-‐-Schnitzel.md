@@ -1,4 +1,4 @@
-# Printer Info: Schnitzel
+# Printer Inf - Schnitzel
 
 ## Description
 
