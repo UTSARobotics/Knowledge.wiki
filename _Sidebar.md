@@ -9,7 +9,9 @@
   * [Workshops](Workshops)
 
 ### Guides:
+#### Github:
   * [Wiki Contribution](Tutorial-New-Post)
+#### 3D Printing:
 
 ## University Rover Challenge:
   * [Project Overview](URC-Overview)
