@@ -12,6 +12,7 @@
 #### Github:
   * [Wiki Contribution](Tutorial-New-Post)
 #### 3D Printing:
+  * [3D Printing Standards](3D-Printing-Standards)
 
 ## University Rover Challenge:
   * [Project Overview](URC-Overview)
