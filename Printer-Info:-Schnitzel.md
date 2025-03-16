@@ -2,7 +2,12 @@
 
 ## Description
 
-Model: [Qidi Tech X-Plus II](https://www.3dprintersbay.com/qidi-tech-x-plus)
+### Model
+[Qidi Tech X-Plus II](https://www.3dprintersbay.com/qidi-tech-x-plus)
+
+### Modification
+
+Our printer has a high-temp extruder attached, this allows us to print materials such a PA-CF12.
 
 ## Software
 
