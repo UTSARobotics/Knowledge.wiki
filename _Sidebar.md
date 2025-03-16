@@ -10,7 +10,7 @@
 
 ### Guides:
 #### Github:
-  * [Wiki Contribution](Tutorial-New-Post)
+  * [Wiki Contribution](Wiki-Contribution-Guide)
 #### 3D Printing:
   * [3D Printing Standards](3D-Printing-Standards)
   * [Printer Info - Schnitzel](Printer-Info-‐-Schnitzel) 
