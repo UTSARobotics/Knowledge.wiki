@@ -4,6 +4,8 @@
 
 The Bambu Lab P1S is a high-speed CoreXY 3D printer with an enclosed chamber, supporting multi-material printing with an AMS (Automatic Material System).
 
+These printers can be found in the makerspace and are a useful resource for fast reliable printing.
+
 ---
 
 ## Supported Filaments
