@@ -1,15 +1,12 @@
 # 3D Printing Standards
 
-Recommended Clearance:
+**Recommended Clearance:**
+- friction fits: 0.2-0.15 mm
+- sliding/rotating fits: 0.5-0.3 mm
 
-friction fits: 0.2-0.15 mm
-
-sliding/rotating fits: 0.5-0.3 mm
-
-Recommended Feature Sizes:
-
-Wall thickness: 0.8 mm
-Minimum feature/hole size: 2.0 mm
+**Recommended Feature Sizes:**
+- Wall thickness: 0.8 mm
+- Minimum feature/hole size: 2.0 mm
 
 ## For PLA prints:
 PLA is a great material for experimentation and prototypes, all parts should be printed in PLA first to check their dimensions and manufacturability. **NEVER PRINT IN AN EXOTIC FILAMENT FOR THE FIRST PRINT!!**
