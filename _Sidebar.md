@@ -1,8 +1,8 @@
 ## Club Information:
 ### General:
-  * [Home](Home)
-  * [News](News)
-  * [Club Structure](Club)
+  * [Home](Home) 🏠
+  * [News](News) 📰
+  * [Club Structure](Club) 🏛️
   * [Vision](5‐Year-Vision-by-2030)
 
 ### Workshops:
