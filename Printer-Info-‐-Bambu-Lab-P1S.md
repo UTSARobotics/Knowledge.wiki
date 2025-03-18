@@ -18,7 +18,7 @@ These printers can be found in the makerspace and are a useful resource for fast
 ## Slicer Software
 
 - **Bambu Studio** – Official slicer (Windows and Mac) [https://bambulab.com/en/download/studio](https://bambulab.com/en/download/studio)
-- **[[Orca Slicer](https://github.com/SoftFever/OrcaSlicer)](https://github.com/SoftFever/OrcaSlicer)** – Community-supported alternative
+- **[Orca Slicer](https://github.com/SoftFever/OrcaSlicer)** – Community-supported alternative
   - You can use the Orca slicer on both Windows and Ubuntu-based OS.
   - Make sure you download the Orca slicer from GitHub, as other sites may have malicious software.
 
