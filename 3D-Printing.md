@@ -1,0 +1,7 @@
+RAS utilizes 3D printing for our workshops and projects. This technology can be a lot if you are not familiar with using it so we have compiled important information so members can use these tools to their full potential and maintain our 3D printing resources
+
+## 3D Printing Standards
+3D printers have a lot of settings that depend on the material being used and the use case. This page details standard settings for common materials we work with.
+
+## Printer Guides
+RAS has multiple different kinds of printers we use, these pages  detail how to use and start working with each printer we have
