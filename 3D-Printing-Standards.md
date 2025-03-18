@@ -1,5 +1,9 @@
 # 3D Printing Standards
 
+Recommended clearance for friction fits: 0.2-0.15 mm
+
+Recommended clearance for sliding/rotating fits: 0.5-0.3 mm
+
 ## For PLA prints:
 PLA is a great material for experimentation and prototypes, all parts should be printed in PLA first to check their dimensions and manufacturability. **NEVER PRINT IN AN EXOTIC FILAMENT FOR THE FIRST PRINT!!**
 
