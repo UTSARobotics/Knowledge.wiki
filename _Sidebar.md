@@ -14,6 +14,7 @@
 #### 3D Printing:
   * [3D Printing Standards](3D-Printing-Standards)
   * [Printer Info - Schnitzel](Printer-Info-‐-Schnitzel) 
+  * [Printer Info - Schnitzel](Printer-Info-‐-Schnitzel) 
 
 ## University Rover Challenge:
   * [Project Overview](URC-Overview)
