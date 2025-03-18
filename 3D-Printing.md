@@ -3,5 +3,10 @@ RAS utilizes 3D printing for our workshops and projects. This technology can be 
 ## 3D Printing Standards
 3D printers have a lot of settings that depend on the material being used and the use case. This page details standard settings for common materials we work with.
 
+[3D Printing Standards](3D-Printing-Standards)
+
 ## Printer Guides
 RAS has multiple different kinds of printers we use, these pages  detail how to use and start working with each printer we have
+
+[Printer Info ‐ Schnitzel](Printer-Info-‐-Schnitzel)
+[Printer Info - Bambu Lab P1S](Printer-Info-‐-Bambu-Lab-P1S)
