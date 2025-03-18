@@ -11,7 +11,7 @@
 ### Guides:
 #### Github:
   * [Wiki Contribution](Wiki-Contribution-Guide)
-#### 3D Printing:
+#### [3D Printing](3D-Printing):
   * [3D Printing Standards](3D-Printing-Standards)
   * [Printer Info - Schnitzel](Printer-Info-‐-Schnitzel) 
   * [Printer Info - Bambulab P1S](Printer-Info-‐-Bambu-Lab-P1S) 
