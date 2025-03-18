@@ -11,5 +11,3 @@ We are the [UTSA](https://utsa.org/) [IEEE RAS](https://www.ieee-ras.org/) Stude
 ## Highlighted Pages
 
 [3D Printing Resources](3D-Printing)
-
-CAD Resources
