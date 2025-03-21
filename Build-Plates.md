@@ -2,10 +2,10 @@ The build plate is the foundation of each print. There are many types of build p
 
 ![Buildplate banner](https://github.com/UTSARobotics/Knowledge/blob/main/Images/Buildplates-banner.png)
 
-# Heated vs. Cool Plates
+# 🌡️ Heated vs. Not Heated
 A heated build plate helps with adhesion and reducing warping, especially for materials like ABS, PETG, and Nylon. A cool plate can be used for materials that do not warp significantly, such as PLA. Some materials require specialized surfaces to adhere properly, regardless of temperature.
 
-# PET
+# 💪 PET
 PET (Polyethylene Terephthalate) sheets are commonly used as build surfaces due to their durability and good adhesion properties. They provide strong first-layer adhesion for materials like PLA and PETG while allowing prints to be removed with relative ease after cooling.
 
 ## Considerations:
@@ -18,7 +18,7 @@ PET (Polyethylene Terephthalate) sheets are commonly used as build surfaces due 
 - Metal tools can be used but avoid scraping aggressively to prevent surface damage.
 - Replace when adhesion significantly decreases.
 
-# PEI
+# 🔗 PEI
 PEI (Polyetherimide) is a popular build surface due to its strong adhesion properties and durability. It comes in two main types: textured and smooth.
 
 ## Textured
@@ -49,7 +49,7 @@ Smooth PEI sheets offer a glossy finish on the bottom of prints and are often la
 - Occasionally sand lightly with fine-grit sandpaper to refresh adhesion.
 - Avoid excessive use of adhesives that can create buildup.
 
-# Glass
+# 🥃 Glass
 Glass build plates provide a flat, smooth surface that can enhance first-layer adhesion when used with adhesives like glue stick or hairspray.
 
 ## Considerations:
@@ -63,7 +63,7 @@ Glass build plates provide a flat, smooth surface that can enhance first-layer a
 - Use a razor blade or scraper to remove stubborn residue.
 - Avoid sudden temperature changes to prevent cracking.
 
-# PEY
+# ✨ PEY
 PEY (Polyethylene) is a less common build surface, typically used for specialized applications.
 
 ## Considerations:
