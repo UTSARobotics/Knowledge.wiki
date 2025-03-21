@@ -41,12 +41,12 @@ Smooth PEI sheets offer a glossy finish on the bottom of prints and are often la
 
 ### Considerations:
 - Provides a smooth bottom surface for prints.
+- Great for PLA but struggles with other materials
 - Requires regular cleaning with isopropyl alcohol to maintain adhesion.
 - May need additional adhesives for some materials.
 
 ### Cleaning/Care:
 - Clean with isopropyl alcohol before each print.
-- Occasionally sand lightly with fine-grit sandpaper to refresh adhesion.
 - Avoid excessive use of adhesives that can create buildup.
 
 # 🥃 Glass
