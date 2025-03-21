@@ -19,3 +19,6 @@ RAS has multiple different kinds of printers we use, these pages  detail how to 
 [Printer Info ‐ Schnitzel](Printer-Info-‐-Schnitzel)
 
 [Printer Info - Bambu Lab P1S](Printer-Info-‐-Bambu-Lab-P1S)
+
+## Build Plates
+Ras uses mostly PET and textured PEI beds for printing to learn more about which bed to use and how to care for each refer to [the build plate guide](Build-Plates)
