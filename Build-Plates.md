@@ -1,5 +1,7 @@
 The build plate is the foundation of each print. There are many types of build plates with different characteristics. This page introduces the common types of build plates and discusses considerations that must be made with each.
 
+![Buildplate banner](https://github.com/UTSARobotics/Knowledge/blob/main/Images/Buildplates-banner.png)
+
 # Heated vs. Cool Plates
 A heated build plate helps with adhesion and reducing warping, especially for materials like ABS, PETG, and Nylon. A cool plate can be used for materials that do not warp significantly, such as PLA. Some materials require specialized surfaces to adhere properly, regardless of temperature.
 
