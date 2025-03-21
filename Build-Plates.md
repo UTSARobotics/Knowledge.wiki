@@ -8,6 +8,7 @@ The build plate is the foundation of each print. There are many types of build p
 - [PET](#pet)
 - [PEI](#pei)
   - [Textured](#textured)
+  - [Smooth](#smooth)
 - [Glass](#glass)
 - [PEY](#pey)
 
@@ -19,7 +20,7 @@ PET (Polyethylene Terephthalate) sheets are commonly used as build surfaces due 
 
 ## Considerations:
 - Works well with PLA, PETG, and TPU.
-- Glue sticks and other adhesives should be used to improve adhision.
+- Glue sticks and other adhesives should be used to improve adhesion.
 - Typically used with a heated bed for optimal adhesion.
 
 ## Cleaning/Care:
