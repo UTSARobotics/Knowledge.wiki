@@ -4,7 +4,6 @@ The build plate is the foundation of each print. There are many types of build p
 
 # Table of Contents
 - [Heated vs. Cool Plates](#heated-vs-cool-plates)
-  - [Cleaning/Care](#cleaningcare)
 - [PET](#pet)
 - [PEI](#pei)
   - [Textured](#textured)
