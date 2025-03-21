@@ -16,6 +16,8 @@ RAS utilizes FDM 3D printing for our workshops and projects. This technology can
 ## Printer Guides
 RAS has multiple different kinds of printers we use, these pages  detail how to use and start working with each printer we have
 
+[Printer Info - Pepperoni](Printer-Info-‐-Pepperoni)
+
 [Printer Info - Anchovy](Printer-Info-‐-Anchovy)
 
 [Printer Info ‐ Schnitzel](Printer-Info-‐-Schnitzel)
