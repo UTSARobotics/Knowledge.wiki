@@ -1,6 +1,6 @@
 *This template is used to address and respond to problems.*
 
-*Do hansei (relentless self-reflection) to do kaizen (continuous self-improvement).**
+*Do hansei (relentless self-reflection) to do kaizen (continuous self-improvement).*
 
 ## Project: [Title]
 **Team:** [Names]
