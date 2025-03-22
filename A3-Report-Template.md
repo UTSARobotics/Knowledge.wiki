@@ -1,4 +1,8 @@
-*This template is used to address and respond to problems.*
+This template is used to address and respond to problems. It is a way of visual problem solving promoted by Toyota. 
+A draw io template is provided that you can fill out based on your use case. 
+
+[Draw IO Template](https://drive.google.com/file/d/1q0QI0I6xH1nSwr1hGa8PeldKATl0RIlG/view?usp=sharing)
+
 
 *Do hansei (relentless self-reflection) to do kaizen (continuous self-improvement).*
 
@@ -22,11 +26,15 @@
 **Timeline:**
 
 Action | Owner | Target Date | Status
+
+
 -- | -- | -- | --
 [Task 1] | [Name] | [Date] | [Status]
 [Task 2] | [Name] | [Date] | [Status]
 [Task 3] | [Name] | [Date] | [Status]
 
 
-## Follow-up
-[Next steps and how we'll measure success]
+## References 
+
+[50408-s2 (2).pdf](https://github.com/user-attachments/files/19405167/50408-s2.2.pdf)
+[toyotas-secret-the-a3-report (2).pdf](https://github.com/user-attachments/files/19405168/toyotas-secret-the-a3-report.2.pdf)
