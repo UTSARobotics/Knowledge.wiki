@@ -11,8 +11,8 @@ Our printer has a high-temp extruder attached, this allows us to print materials
 
 ## Software
 
-### Qidi slicer
-Qidi tech offers a slicer software for Windows []()
+### Prusa Slicer
+
 
 ### Orca slicer
 You can use the [Orca slicer](https://github.com/SoftFever/OrcaSlicer) on both Windows and Ubuntu based OS.
