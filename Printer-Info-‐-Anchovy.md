@@ -5,12 +5,14 @@
 
 ### Modification
 
-Our printer has a high-temp extruder attached, this allows us to print materials such a PA-CF12.
+Anchovy is not modified physically but note the firmware
 
 ## Software
 
-### Qidi slicer
-Qidi tech offers a slicer software for Windows []()
+### Prusa slicer
+We prefer to use [Prusa slicer](https://www.prusa3d.com/page/prusaslicer_424/) for our ender-3 printers it works on windows, mac, and linux
+
+add the ender-3 as your printer and use a 0.4mm nozzle.
 
 ### Orca slicer
 You can use the [Orca slicer](https://github.com/SoftFever/OrcaSlicer) on both Windows and Ubuntu based OS.
