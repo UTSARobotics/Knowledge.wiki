@@ -5,7 +5,7 @@
 
 ### Modification
 
-Anchovy is not modified physically but note the firmware
+Anchovy is not modified physically but note the firmware and the bed material is PET
 
 ## Software
 
