@@ -1,5 +1,5 @@
 # Sympy
 
-`sympy` is a computer package for symbolic computer algebra in Python.
+`sympy` is a Python library for symbolic computer algebra in Python.
 
 
