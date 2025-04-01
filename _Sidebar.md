@@ -4,7 +4,7 @@
 ### [Workshops](Workshops)
 ### [Club Guides](Club-Guides)
 ### [3D Printing](3D-Printing)
-### [Club A3 Learning](Club-A3-Learning)
+### [Club A3 Learnings](Club-A3-Learnings)
 
 ## University Rover Challenge:
 ### [Project Overview](URC-Overview)
@@ -12,4 +12,4 @@
 ### [Standards](Standards)
 
 ### [URC Guides](URC-Guides)
-### [URC A3 Learning](URC-A3-Learning)
+### [URC A3 Learnings](URC-A3-Learnings)
