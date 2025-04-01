@@ -1,33 +1,26 @@
 ## Club Information:
-### General:
-  * [Home](Home) 🏠
-  * [News](News) 📰
-  * [Club Structure](Club) 🏛️
-  * [Vision](5‐Year-Vision-by-2030)
 
-### Workshops:
-  * [Workshops](Workshops)
-
-### Guides:
-#### Github:
+### [Home](Home) 🏠
+### [News](News) 📰
+### [Club Structure](Club) 🏛️
+### [Vision](5‐Year-Vision-by-2030)
+### [Workshops](Workshops)
+### [Guides](Guides)
   * [Wiki Contribution](Wiki-Contribution-Guide)
-
-#### [3D Printing](3D-Printing):
+### [3D Printing](3D-Printing):
 
 ## University Rover Challenge:
-  * [Project Overview](URC-Overview)
-  * [Getting Started](URC-Getting-Started)
-  * [Standards](Standards)
+### [Project Overview](URC-Overview)
+### [Getting Started](URC-Getting-Started)
+### [Standards](Standards)
 
-### URC Guides:  
+### [URC Guide](URC-Guides)
 
-#### Onshape:
+
   * [Onshape Quick Start Guide](Onshape-Quick-Start-Guide)
   * [Onshape Best Practices](Onshape-Best-Practices)
 
-#### Ardupilot:
   * [Mission Planner Quick Start Guide](Mission-Planner-Quick-Start-Guide)
   * [Speedy Bee F4 V4 Info](Speedy-Bee-F4-V4-Info)
 
-#### Platformio:
   * [A Gentle Introduction Into Platformio](A-Gentle-Introduction-Into-Platformio)
