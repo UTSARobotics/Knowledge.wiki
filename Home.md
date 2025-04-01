@@ -8,6 +8,8 @@ This is our knowledge base. Here, we post tutorials, standards, and guides to he
 
 We are the [UTSA](https://utsa.org/) [IEEE RAS](https://www.ieee-ras.org/) Student Chapter. [**Our Mission**](https://www.ieee-ras.org/about-ras) is to foster the development and facilitate the exchange of scientific and technological knowledge in Robotics and Automation that benefits members, the profession and humanity.
 
-## Highlighted Pages
+## [News](News) 📰
 
-[3D Printing Resources](3D-Printing)
+## [Club Structure](Club) 🏛️
+
+## [Vision](5‐Year-Vision-by-2030)
