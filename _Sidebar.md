@@ -15,12 +15,3 @@
 ### [Standards](Standards)
 
 ### [URC Guide](URC-Guides)
-
-
-  * [Onshape Quick Start Guide](Onshape-Quick-Start-Guide)
-  * [Onshape Best Practices](Onshape-Best-Practices)
-
-  * [Mission Planner Quick Start Guide](Mission-Planner-Quick-Start-Guide)
-  * [Speedy Bee F4 V4 Info](Speedy-Bee-F4-V4-Info)
-
-  * [A Gentle Introduction Into Platformio](A-Gentle-Introduction-Into-Platformio)
