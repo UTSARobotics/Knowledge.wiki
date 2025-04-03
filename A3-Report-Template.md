@@ -1,26 +1,34 @@
 This template is used to address and respond to problems. It is a way of visual problem solving promoted by Toyota. 
-A draw io template is provided that you can fill out based on your use case. 
+
+In the following wiki we share a DrawIO template and Markdown template for your use. 
+
+The Draw IO template is the preferred method as it allows more visual storytelling and diagramming.
+
+*Do hansei (relentless self-reflection) to do kaizen (continuous self-improvement).*
+
+## Draw IO Template
 
 [Draw IO Template](https://drive.google.com/file/d/1q0QI0I6xH1nSwr1hGa8PeldKATl0RIlG/view?usp=sharing)
 
 
-*Do hansei (relentless self-reflection) to do kaizen (continuous self-improvement).*
 
-## Project: [Title]
+
+## Markdown template
+### Project: [Title]
 **Team:** [Names]
 
 **Date:** [Date]
 
-## Background
+### Background
 [Brief context about why this project was initiated]
 
-## Situation
+### Situation
 [Current state of the problem with key metrics]
 
-## Analysis
+### Analysis
 [Root causes identified and potential solutions]
 
-## Goals and Action
+### Goals and Action
 [What we aim to achieve and how]
 
 **Timeline:**
