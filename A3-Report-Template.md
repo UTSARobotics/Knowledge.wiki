@@ -34,8 +34,6 @@ The Draw IO template is the preferred method as it allows more visual storytelli
 **Timeline:**
 
 Action | Owner | Target Date | Status
-
-
 -- | -- | -- | --
 [Task 1] | [Name] | [Date] | [Status]
 [Task 2] | [Name] | [Date] | [Status]
