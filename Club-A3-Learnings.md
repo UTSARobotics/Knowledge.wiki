@@ -5,3 +5,4 @@
 - [A3 April Fools Noise Maker Workshop](A3‐2025.04.01‐April‐Fools‐Workshop)
 
 ## Operations
+- [A3 2024-2025 Funding](2025.04.04‐A3‐Funding)
