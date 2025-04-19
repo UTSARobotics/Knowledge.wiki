@@ -1,3 +1,7 @@
+This page offers A3 reports relating to all the club's organizational learning.
+To learn more about A3 reports see the following [page](A3-Report-Template).
+
+
 ## URC
 - [A3 March URC Failures](A3-March-URC-Failures)
 
