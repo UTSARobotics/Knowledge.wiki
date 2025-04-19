@@ -4,6 +4,7 @@ To learn more about A3 reports see the following [page](A3-Report-Template).
 
 ## URC
 - [A3 March URC Failures](A3-March-URC-Failures)
+- [A3 Project Scheduling Considerations Based on Student Semester Workload]()
 
 ## Workshops
 - [A3 April Fools Noise Maker Workshop](A3‐2025.04.01‐April‐Fools‐Workshop)
