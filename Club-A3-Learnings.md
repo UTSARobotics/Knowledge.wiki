@@ -6,3 +6,4 @@
 
 ## Operations
 - [A3 2024-2025 Funding](2025.04.04‐A3‐Funding)
+- [A3 On Keeping Books on Bookshelf]()
