@@ -7,7 +7,5 @@
 
 ## University Rover Challenge:
 ### [Project Overview](URC-Overview)
-### [Getting Started](URC-Getting-Started)
-### [Standards](Standards)
-
 ### [URC Guides](URC-Guides)
+### [Standards](Standards)
