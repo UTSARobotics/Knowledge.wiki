@@ -12,9 +12,9 @@ This is the hub for information about club policies, forms, procedures, and tech
 
 * [A3 Report Template](A3-Report-Template)
 
-## Technical
+## Equipment
 
 ### Batteries
 
-* [Battery Charging](Battery-Charging)
+* [Battery Charging](Battery-Charging) 
 
