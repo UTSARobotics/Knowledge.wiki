@@ -14,7 +14,7 @@ This is the hub for information about club policies, forms, procedures, and tech
 
 ## Technical
 
-## Batteries
+### Batteries
 
 * [Battery Charging](Battery-Charging)
 
