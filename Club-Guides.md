@@ -15,6 +15,10 @@ This is the hub for information about club policies, forms, procedures, and tech
 
 ## Equipment
 
+### 3D Printing
+
+* [3D Printing](3D-Printing)
+
 ### Batteries
 
 * [Battery Charging](Battery-Charging) 
