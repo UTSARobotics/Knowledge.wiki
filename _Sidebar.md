@@ -3,7 +3,6 @@
 ### [Home](Home) 🏠
 ### [Workshops](Workshops)
 ### [Club Guides](Club-Guides)
-### [3D Printing](3D-Printing)
 ### [Club A3 Learnings](Club-A3-Learnings)
 
 ## University Rover Challenge:
