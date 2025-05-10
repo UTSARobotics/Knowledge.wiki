@@ -23,3 +23,7 @@ This is the hub for information about club policies, forms, procedures, and tech
 
 * [Battery Charging](Battery-Charging) 
 
+### Microcontrollers
+
+* [Rpi Pico 2](Rpi-Pico-Guide)
+
