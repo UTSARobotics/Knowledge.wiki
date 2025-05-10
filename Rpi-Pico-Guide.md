@@ -10,4 +10,5 @@
 ## Ref
 
 [Pico Website](https://www.raspberrypi.com/documentation/microcontrollers/pico-series.html)
-(Pico 1 Datasheet)(https://datasheets.raspberrypi.com/pico/pico-datasheet.pdf)
+
+[Pico 1 Datasheet](https://datasheets.raspberrypi.com/pico/pico-datasheet.pdf)
