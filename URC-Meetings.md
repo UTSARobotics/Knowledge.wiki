@@ -1,0 +1,24 @@
+# 2025-09-03 Leadership Planning Meeting
+- Alec, Preston, David, Sergio, Matthew
+- Discussed URC Project tasks and requirements
+- Highlighted URC requirements document
+- Module Structure:
+    - Rover (Frame and drivetrain, Matthew)
+    - Autonomy (Control and autonomy software, Preston)
+    - Arm (Mechanical design, David)
+    - Science (Sampling and laboratory work, Alec)
+- Missions:
+    - Science (life detection)
+    - Delivery (carry objects to astronauts)
+    - Equipment servicing (carry objects, type on keyboard)
+    - Autonomy (GPS and ArUco, autonomous navigation, object detection)
+- Requirements:
+    - 5kg payload arm
+    - arm types on keyboard
+    - arm reaches 1.5m (when mounted)
+    - sci module can dig >10cm
+    - sci module can identify signs of life
+    - sci module can store sample
+    - weight < 50kg
+    - Range 2 km
+    - 30 minute battery, 4x.
