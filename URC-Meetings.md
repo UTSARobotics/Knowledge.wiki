@@ -1,4 +1,4 @@
-# 2025-09-03 Leadership Planning Meeting
+# 2025-09-05 Leadership Planning Meeting
 - Alec, Preston, David, Sergio, Matthew
 - Discussed URC Project tasks and requirements
 - Highlighted URC requirements document
