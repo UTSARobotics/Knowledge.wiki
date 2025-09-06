@@ -1,3 +1,6 @@
+## Meeting Notes
+  * [Meeting minutes](URC-Meetings)
+
 ## A3 Reports
   * [A3 Report Template](A3-Report-Template)
 
