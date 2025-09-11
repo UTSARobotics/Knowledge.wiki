@@ -1,3 +1,16 @@
+# 2025-09-05 Science Module
+- Kari, Donny, Alec
+- Semester TODO:
+    - Embedded ML Project
+    - Frame-to-frame bacteria counting
+    - Automatic dataset generation - stable diffusion, DINOv3, SAM, VEO
+    - Sample collection
+    - Sample / slide prep
+    - automated microscope stage - openflexure
+    - epifluorescense microscope - yellow filter paper, openflexure, blue led ring with diffuser
+    - Evolutionary design optimization - isomorphic material topology optimization for 3D printed flexures, minimize creep
+- General meeting on Friday to recruit and split new/interested members into modules
+
 # 2025-09-05 Leadership Planning Meeting
 - Alec, Preston, David, Sergio, Matthew
 - Discussed URC Project tasks and requirements
