@@ -1,4 +1,18 @@
-# 2025-09-05 Science Module
+
+# 2025-09-17 Science Module
+- Discussed last semester dataset gathering https://git.sr.ht/~alecgraves/sieve
+- Discussed goals for the semester: larger dataset through [DINOv3](https://ai.meta.com/dinov3/) and [SAM](https://segment-anything.com/)
+- Discussed fungi detection neural network
+- Discussed python-opencv non-machine-learning code for bacteria counting 
+
+Homework (Try to type out the code yourself into a text file and run it, try not to copy and paste): 
+1. install the torch and torchvision pytorch python libraries on your own computer:
+    1. https://pytorch.org/get-started/locally/
+2. Then run this tutorial:
+    1. https://docs.pytorch.org/tutorials/beginner/blitz/cifar10_tutorial.html
+
+
+# 2025-09-10 Science Module
 - Kari, Donny, Alec
 - Semester TODO:
     - Embedded ML Project
