@@ -11,6 +11,10 @@ Homework (Try to type out the code yourself into a text file and run it, try not
 2. Then run this tutorial:
     1. https://docs.pytorch.org/tutorials/beginner/blitz/cifar10_tutorial.html
 
+# 2025-09-12 First URC General Meeting
+- [see slides](https://github.com/UTSARobotics/Knowledge/blob/main/urc_2024-09-12.pdf)
+- Discussed mission notes and module team structure
+- Discussed meeting times
 
 # 2025-09-10 Science Module
 - Kari, Donny, Alec
