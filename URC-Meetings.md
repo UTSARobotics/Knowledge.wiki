@@ -1,4 +1,51 @@
 
+# 2025-10-03 URC GENERAL
+- intro
+	- one month in
+	- 3 months to first draft of rover (January Deadline)
+- ROVER
+	- rover design
+	- sean working on module attachment
+	- wheel designs started, need to calculate sizes
+	- frame design started
+- AUTONOMY
+	- rpi 4 acquired
+	- speedybee FC
+	- four members, 3 tasks set up: firmware, setup, etc.
+	- missionplanner, config with speedybee
+	- designing autonomy module board to hold computers
+	- speedybee breakout board - easy plugin
+	- moving to docker. - need to make tutorial; port arm software
+	- 2 members in training (1 fresh, 1 jr)
+- ARM
+	- limit switch updates j1, j2 (new print), ~j3
+	- cycloidal gear prototype. Will test next week.
+	- servo crimp connector problems in progress
+	- 3-4 members in training (3d printing workshop next week)
+- SCIENCE
+	- odroid m2 - porting neural network
+	- todo sample processing and collection
+	- gantry robot thing
+	- and assemble microscope
+- misc
+	- 3d printers, working fine, risoto online
+	- after tues, david creates ras ebay to create old 3d printers.
+	- track attendance numbers to upgrade lab
+	- give receipts to david to work with RAS treasurer for reimbursement.
+	- need event coordinator to document meetings for URC
+
+
+# 2025-10-01 Science Module
+- Converted fungi biology-detection model to ONNX format for conversion
+- Worked on Odroid M2
+- Need to make bacteria pytorch
+- Need to convert models to Odroid format
+- Need to start mechanical layout and design for module
+
+# 2025-09-24 Science Module
+- Discussed pytorch (neural network framework)
+- homework: install pytorch, run tutorial https://pytorch.org/get-started/locally
+
 # 2025-09-17 Science Module
 - Discussed last semester dataset gathering https://git.sr.ht/~alecgraves/sieve
 - Discussed goals for the semester: larger dataset through [DINOv3](https://ai.meta.com/dinov3/) and [SAM](https://segment-anything.com/)
