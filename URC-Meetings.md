@@ -1,3 +1,36 @@
+# 2025-10-10 URC GENERAL
+- intro
+    - end of october need to register for URC competition
+    - need to document the schedule / gantt chart.
+- ROVER
+    - found attachment system for arm - screw
+    - wheel design and frame progress continuing
+    - suspension - determining pulley lengths.
+    - NEED WEIGHTS OF MODULES (ARM, SCEINCE)
+    - Need to know distance off ground for arm module - 1.5m to ground
+        - 1.e.i  Equipment requiring interaction will be between 1.5 m height and the ground
+    - speeds: 10mph (5m/s), about 1m/s/s accel
+- AUTONOMY
+    - Speedybee work in-progress.
+    - Want to purchase
+    - Victor wants to work on uploading the firmware on SpeedyBee
+    - Nicolas - new member
+    - Need mini rover assembled and roving around to test flight controller
+- ARM
+    - arm is slow due to midterms but continuing
+    - j3 progressing, limit switch updates, j2, cycloidal drive design new member assigned (solidworks->onshape).
+    - onshape gear in a few weeks
+    - preston re0adjusted and aligned arm extrusions
+    - elijah developed T bracked for limit switch
+    - j2 - design updated, but needs to be modified and printed for limit switch interaction.
+    - two printers online, selling old printers, need to update BOM
+- SCIENCE
+    - Running microbe detection neural network on low-power embedded computer (odroid m2)
+    - Training for machine learning models using PyTorch.
+    - Still need ME work for sample processing, drill collection, sample storage
+- concerns
+    - none
+
 
 # 2025-10-03 URC GENERAL
 - intro
