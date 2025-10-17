@@ -1,3 +1,31 @@
+# 2025-10-17 URC GENERAL
+ROVER:
+- Suspension model done - Onshape
+- Unknown progres on module connect system
+- Friction calculations for wheels done
+
+AUTONOMY:
+- Working on Ardurover setup
+- Dockerizing robotics dev workflow
+- Send docker image to Louis to upload to DockerHub, also save dockerfile to Git
+
+ARM
+- Still working on team communication and coordination, logistics
+- Working on limit switch design
+- Working on cycloidal drives.
+
+SCIENCE
+- neural network working on Odroid NPU
+- Bacteria detection code works, needs work
+- Working on Quicksand
+- Starting work on sample processing automation design after next week.
+
+OTHER
+- Hackathon next weeked, register!! https://rowdyhacks.org/
+- Submodule parts lists - need for each submodule
+- Upcoming orders: belts, aluminum extrusion
+
+
 # 2025-10-10 URC GENERAL
 - intro
     - end of october need to register for URC competition
