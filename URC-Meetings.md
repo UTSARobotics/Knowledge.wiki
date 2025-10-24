@@ -1,3 +1,36 @@
+# General Meeting 2025-10-24
+## Frame module
+- good progress on suspension and wheel
+- not much progress on attachment, busy people
+- Need to finish cad and put together parts lists
+
+## ARM:
+- Elijah - working on T nuts for limit switch mechanism, almost complete and moving to metal
+- Concerns on lengths of arm - may increase J3 length, increasing weight, need higher gear ratio.
+- Considering adjustable module attachment height.
+- Cycloidal gear design - good progress on prototype
+- J3 - sean and markus starting to 3D print (2 weeks)
+- landon starting to import solidworks files to onshape.
+- need to repair wring - move from solid core
+
+## Autonomy
+- Smaller rover deisng - making PCB breakout board for 4 motors from ESP32 PWM.
+- made PDB for lipo to buck converters.
+- Preston: progressing on mini rover during hackathon - making it move
+- Flight controller- ardupilot software running on the pi, working on configuration for flight controller.
+- Working on dockerfile, making first one work
+
+## Science
+- Software prototypes completed for fungi detection, running on Odroid NPU
+- Bacteria detection  - opencv demo script
+- Need to work on software architecture
+- Starting CAD designs for sample manipulation and processing system.
+
+## General
+- ROWDYHACKS THIS WEEKEND!! REGISTER NOW
+- Targeting end of November for frame
+- Working on mini rover this weekend at ROWDYHACLS
+
 # 2025-10-17 URC GENERAL
 ROVER:
 - Suspension model done - Onshape
