@@ -1,3 +1,49 @@
+# URC General 2025-11-14
+## Rover
+- no tread design yet. 
+- 10" diameter, 4" width
+- attach system - design progressing.
+	- making guide rails to make it easy
+	- bracket thumb screws for circuit boards
+	- power distribution boards
+	- one for the arm.
+	- one for the science module.
+- Working on way for arm to not interfere with front wheels - maybe having arm on rail system
+	- could use set screw.
+- suspension - meeting sometime next week.
+- $500 budget - for rover body. Waiting on 3d printers for wheels
+
+## Arm module info
+- People busy, end of semesetr.
+- j3 joint prototype printing
+- shaft guide for new cycloidal gear
+- matthew working assisting with the arm. Needs cycloidal gear ratio - found motor specs
+- David - testing printing new stuff with print options - less support, easier to modify. working on tuning
+- Elijah - new limit switch, testing new brackets 38.5mm w
+- Alexandra - learning onshape
+- J2 - team working during week, still tuning width tolerance.
+- arm task key things: slip fix (high torque belts, - Matthew), need to update documentation
+- Thanksgiving poll- see who is here.
+
+## autonomous team
+- Prime - Started dockerfile
+- Victor - flashed flight control module, developing control system with preston
+- preston - working on mini rover, ESP32 driver- comms with rpi to rover.
+
+## Science module
+- starting work on sample processing automation
+- mini arm for onboard laboratory automation - working on this weekend.
+- Onshape- printing over the weekend.
+
+## misc.
+- some people need lab access - david working on it.
+- printer - filament causing issues.
+- should be able to purchase new printers soon, 2-3 printers - share with RAS, pes, pels.
+- RAS General meeting on RAS
+- Share progress on general meeting on monday; post pics, post updates.
+
+# *(todo insert missing)*
+
 # General Meeting 2025-10-24
 ## Frame module
 - good progress on suspension and wheel
