@@ -17,7 +17,7 @@
 - People busy, end of semesetr.
 - j3 joint prototype printing
 - shaft guide for new cycloidal gear
-- matthew working assisting with the arm. Needs cycloidal gear ratio - found motor specs
+- Matthew working assisting with the arm. Needs cycloidal gear ratio - found motor specs
 - David - testing printing new stuff with print options - less support, easier to modify. working on tuning
 - Elijah - new limit switch, testing new brackets 38.5mm w
 - Alexandra - learning onshape
