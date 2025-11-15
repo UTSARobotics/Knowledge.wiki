@@ -27,8 +27,8 @@
 
 ## autonomous team
 - Prime - Started dockerfile
-- Victor - flashed flight control module, developing control system with preston
-- preston - working on mini rover, ESP32 driver- comms with rpi to rover.
+- Victor - flashed flight control module, developing control system with Preston
+- Preston - working on mini rover, ESP32 driver- comms with rpi to rover.
 
 ## Science module
 - starting work on sample processing automation
