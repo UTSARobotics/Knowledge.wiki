@@ -12,6 +12,7 @@
 * Install the ubuntu 22.04 image from the kria downloads page
 * Realsense: https://github.com/realsenseai/librealsense/blob/master/doc/libuvc_installation.md
 * install ros2 humble (ubuntu 22.04)
+* make ssh key `ssh-keygen -t ed25519`
 
 ## Onshape
   * [Onshape Quick Start Guide](Onshape-Quick-Start-Guide)
